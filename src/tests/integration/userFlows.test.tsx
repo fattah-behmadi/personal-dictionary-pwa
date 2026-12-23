@@ -16,7 +16,7 @@ beforeAll(()=>{
 afterEach(()=>{cleanup();vi.restoreAllMocks();});
 describe('working user flows',()=>{
  it('creates an entry and linked example, reloads the UI, searches and restores from trash',async()=>{
-   const user=userEvent.setup();location.hash='/library';render(<App/>);
+   const user=userEvent.setup();location.hash='/library';render(<App services={createAppServices({seedSamples:false})}/>);
    await screen.findByText('Your lexicon starts here');
    await user.click(screen.getByRole('button',{name:'Add your first entry'}));
    await user.type(screen.getByRole('textbox',{name:'Headword or title *'}),'take');
@@ -31,7 +31,7 @@ describe('working user flows',()=>{
    await user.type(screen.getByRole('textbox',{name:'English sentence *'}),'Take an umbrella with you.');
    await user.click(screen.getAllByRole('button',{name:'Save on this device'})[0]);
    await screen.findByRole('heading',{name:'Example information'});
-   cleanup();location.hash='/library';render(<App/>);
+   cleanup();location.hash='/library';render(<App services={createAppServices({seedSamples:false})}/>);
    const search=await screen.findByRole('searchbox',{name:'Search your local library'});
    await user.type(search,'take');
    await screen.findByText('02 · LINKED EXAMPLES');

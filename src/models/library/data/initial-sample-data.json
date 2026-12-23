@@ -1,0 +1,1302 @@
+{
+  "version": 1,
+  "source": "data.txt",
+  "createdAt": "2026-12-23T00:00:00.000Z",
+  "entries": [
+    {
+      "term": "desperately worried",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "به‌شدت نگران",
+      "usage": "desperately قید است و شدت worried را بیشتر می‌کند.",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.1"
+      ],
+      "related": [
+        "desperately"
+      ]
+    },
+    {
+      "term": "enrol on a course",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "در یک دوره ثبت‌نام کردن",
+      "usage": "این شکل در انگلیسی بریتانیایی رایج است؛ در آمریکایی معمولاً enroll in a course می‌گویند.",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.1"
+      ],
+      "related": [
+        "enroll in a course"
+      ]
+    },
+    {
+      "term": "make a decision",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "تصمیم گرفتن",
+      "usage": "می‌گوییم make، نه do a decision.",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.1"
+      ]
+    },
+    {
+      "term": "give someone a ring",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "به کسی زنگ زدن",
+      "usage": "عبارت رایج بریتانیایی و غیررسمی است؛ آمریکایی: give someone a call.",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.1"
+      ],
+      "related": [
+        "give someone a call"
+      ]
+    },
+    {
+      "term": "have a long chat",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "گفت‌وگوی طولانی داشتن",
+      "usage": "می‌گوییم have a chat.",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.1"
+      ]
+    },
+    {
+      "term": "study for a degree",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "برای گرفتن مدرک تحصیل کردن",
+      "usage": "study for یعنی برای به‌دست‌آوردن چیزی درس خواندن.",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.1"
+      ]
+    },
+    {
+      "term": "meet the requirements",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "شرایط لازم را برآورده کردن",
+      "usage": "meet اینجا به معنی «برآورده کردن» است.",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.1"
+      ]
+    },
+    {
+      "term": "university entry",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "ورود به دانشگاه / پذیرش دانشگاه",
+      "usage": "ترکیبی اسمی است که در متن با شرایط پذیرش آمده است.",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.1"
+      ]
+    },
+    {
+      "term": "do a course",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "یک دوره گذراندن",
+      "usage": "در بریتانیایی رایج است؛ در آمریکایی take a course هم معمول است.",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.1"
+      ],
+      "related": [
+        "take a course"
+      ]
+    },
+    {
+      "term": "set up your own business",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "کسب‌وکار خودت را راه‌اندازی کردن",
+      "usage": "set up یعنی ایجاد یا راه‌اندازی کردن.",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.1"
+      ]
+    },
+    {
+      "term": "a wise choice",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "انتخابی عاقلانه",
+      "usage": "wise یعنی عاقلانه یا سنجیده.",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.1"
+      ],
+      "related": [
+        "wise"
+      ]
+    },
+    {
+      "term": "have a party",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "مهمانی برگزار کردن",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.2"
+      ]
+    },
+    {
+      "term": "take an exam",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "امتحان دادن",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.2"
+      ],
+      "related": [
+        "sit an exam"
+      ]
+    },
+    {
+      "term": "give a lecture",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "سخنرانی کردن",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.2"
+      ]
+    },
+    {
+      "term": "make good progress",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "پیشرفت خوبی کردن",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.2"
+      ],
+      "related": [
+        "make progress"
+      ]
+    },
+    {
+      "term": "do your duty",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "وظیفه خود را انجام دادن",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.2"
+      ]
+    },
+    {
+      "term": "make progress",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "پیشرفت کردن",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.2"
+      ],
+      "related": [
+        "make good progress"
+      ]
+    },
+    {
+      "term": "do some work",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "مقداری کار انجام دادن",
+      "usage": "شکل نادرست در تمرین: made some work\nترکیب طبیعی do some work است.",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.3"
+      ]
+    },
+    {
+      "term": "have a rest",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "استراحت کردن",
+      "usage": "شکل نادرست در تمرین: spent a rest\nمی‌گوییم have a rest؛ همچنین take a rest هم درست است.",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.3"
+      ],
+      "related": [
+        "take a rest"
+      ]
+    },
+    {
+      "term": "do some shopping",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "کمی خرید کردن",
+      "usage": "شکل نادرست در تمرین: have some shopping\nبرای خرید کردن می‌گوییم do some shopping یا go shopping.",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.3"
+      ],
+      "related": [
+        "go shopping"
+      ]
+    },
+    {
+      "term": "make a special effort",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "تلاش ویژه‌ای کردن",
+      "usage": "شکل نادرست در تمرین: do a special effort\nترکیب درست make an effort است.",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.3"
+      ],
+      "related": [
+        "make an effort"
+      ]
+    },
+    {
+      "term": "take a look at",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "نگاهی به چیزی انداختن",
+      "usage": "شکل نادرست در تمرین: gave a look at\nمی‌گوییم take a look at. در بریتانیایی have a look at هم رایج است.",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.3"
+      ],
+      "related": [
+        "have a look at"
+      ]
+    },
+    {
+      "term": "very easy recipes",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "دستورهای آشپزی بسیار آسان",
+      "usage": "شکل نادرست در تمرین: totally easy recipes\nدر این جمله very یا really طبیعی‌تر است. totally easy ممکن است در گفتار خودمانی شنیده شود، اما انتخاب معمول کتاب نیست.",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.3"
+      ],
+      "related": [
+        "really easy recipes"
+      ]
+    },
+    {
+      "term": "make a good impression",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "تأثیر خوبی گذاشتن",
+      "usage": "شکل نادرست در تمرین: do a good impression\nترکیب درست make an impression است.",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.3"
+      ],
+      "related": [
+        "make an impression"
+      ]
+    },
+    {
+      "term": "thoroughly enjoy",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "کاملاً لذت بردن",
+      "usage": "شکل نادرست در تمرین: utterly enjoyed\nthoroughly enjoy ترکیب رایج‌تری است. utterly بیشتر با صفت‌هایی مثل utterly exhausted می‌آید.",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.3"
+      ]
+    },
+    {
+      "term": "lead a group of people",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "گروهی از مردم را رهبری کردن",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.4"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "term": "lead a country",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "رهبری یک کشور را بر عهده داشتن",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.4"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "term": "lead an expedition",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "هدایت یک گروه اکتشافی یا سفر اکتشافی",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.4"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "term": "lead a discussion",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "جلسه یا بحثی را هدایت کردن",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.4"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "term": "lead an inquiry into something",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "مسئول هدایت تحقیق یا بررسی دربارهٔ چیزی بودن",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.4"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "term": "lead someone by the nose",
+      "kind": "idiom",
+      "pos": "idiom",
+      "persian": "کسی را کاملاً کنترل کردن و واداشتن به انجام خواسته‌ها",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "exercise-2.4"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "term": "desperately",
+      "kind": "word",
+      "pos": "adverb",
+      "persian": "شدیداً، به‌شدت",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "over-to-you-desperately"
+      ],
+      "related": [
+        "desperately worried",
+        "desperately need something",
+        "desperately want to do something",
+        "desperately try to do something",
+        "desperately search for something"
+      ]
+    },
+    {
+      "term": "desperately need something",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "به‌شدت به چیزی نیاز داشتن",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "over-to-you-desperately"
+      ],
+      "related": [
+        "desperately"
+      ]
+    },
+    {
+      "term": "desperately want to do something",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "خیلی زیاد خواستن کاری را انجام داد",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "over-to-you-desperately"
+      ],
+      "related": [
+        "desperately"
+      ]
+    },
+    {
+      "term": "desperately try to do something",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "با تلاش زیاد سعی کردن کاری را انجام داد",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "over-to-you-desperately"
+      ],
+      "related": [
+        "desperately"
+      ]
+    },
+    {
+      "term": "desperately search for something",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "با اضطراب و شدت دنبال چیزی گشتن",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "over-to-you-desperately"
+      ],
+      "related": [
+        "desperately"
+      ]
+    },
+    {
+      "term": "pain",
+      "kind": "word",
+      "pos": "noun",
+      "persian": "درد",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "over-to-you-pain"
+      ],
+      "related": [
+        "severe pain",
+        "chronic pain",
+        "relieve the pain",
+        "be in pain"
+      ]
+    },
+    {
+      "term": "severe pain",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "درد شدید",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "over-to-you-pain"
+      ],
+      "related": [
+        "pain"
+      ]
+    },
+    {
+      "term": "chronic pain",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "درد مزمن؛ دردی که مدت زیادی ادامه دارد",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "over-to-you-pain"
+      ],
+      "related": [
+        "pain"
+      ]
+    },
+    {
+      "term": "relieve the pain",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "درد را تسکین دادن",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "over-to-you-pain"
+      ],
+      "related": [
+        "pain"
+      ]
+    },
+    {
+      "term": "be in pain",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "درد داشتن",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "over-to-you-pain"
+      ],
+      "related": [
+        "pain"
+      ]
+    },
+    {
+      "term": "wise",
+      "kind": "word",
+      "pos": "adjective",
+      "persian": "عاقلانه، سنجیده",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "over-to-you-wise"
+      ],
+      "related": [
+        "a wise choice",
+        "a wise decision",
+        "a wise move",
+        "wise words",
+        "be wise to do something"
+      ]
+    },
+    {
+      "term": "a wise decision",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "تصمیمی عاقلانه",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "over-to-you-wise"
+      ],
+      "related": [
+        "wise"
+      ]
+    },
+    {
+      "term": "a wise move",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "اقدامی سنجیده",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "over-to-you-wise"
+      ],
+      "related": [
+        "wise"
+      ]
+    },
+    {
+      "term": "wise words",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "حرف‌های عاقلانه",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "over-to-you-wise"
+      ],
+      "related": [
+        "wise"
+      ]
+    },
+    {
+      "term": "be wise to do something",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "عاقلانه بودنِ انجام کاری",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "over-to-you-wise"
+      ],
+      "related": [
+        "wise"
+      ]
+    },
+    {
+      "term": "run",
+      "kind": "word",
+      "pos": "verb",
+      "persian": "دویدن؛ اداره کردن؛ تمام شدن؛ دچار شدن",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "over-to-you-run"
+      ],
+      "related": [
+        "run a business",
+        "run a marathon",
+        "run out of something",
+        "run into trouble"
+      ],
+      "meanings": [
+        {
+          "pos": "verb",
+          "persian": "دویدن",
+          "usage": "run a marathon",
+          "terms": [
+            "run a marathon"
+          ]
+        },
+        {
+          "pos": "verb",
+          "persian": "اداره کردن",
+          "usage": "run a business",
+          "terms": [
+            "run a business"
+          ]
+        },
+        {
+          "pos": "verb",
+          "persian": "تمام شدن",
+          "usage": "run out of something",
+          "terms": [
+            "run out of something"
+          ]
+        },
+        {
+          "pos": "verb",
+          "persian": "دچار شدن؛ به مشکل برخوردن",
+          "usage": "run into trouble",
+          "terms": [
+            "run into trouble"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "run a business",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "کسب‌وکاری را اداره کردن",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "over-to-you-run"
+      ],
+      "related": [
+        "run"
+      ]
+    },
+    {
+      "term": "run a marathon",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "در ماراتن دویدن",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "over-to-you-run"
+      ],
+      "related": [
+        "run"
+      ]
+    },
+    {
+      "term": "run out of something",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "چیزی تمام شدن",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "over-to-you-run"
+      ],
+      "related": [
+        "run"
+      ]
+    },
+    {
+      "term": "run into trouble",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "به دردسر یا مشکل برخوردن",
+      "usage": "",
+      "tags": [
+        "sample",
+        "collocations",
+        "over-to-you-run"
+      ],
+      "related": [
+        "run"
+      ]
+    },
+    {
+      "term": "enroll in a course",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "در یک دوره ثبت‌نام کردن",
+      "usage": "شکل رایج آمریکاییِ enrol on a course.",
+      "tags": [
+        "sample",
+        "collocations",
+        "lesson-variants"
+      ],
+      "related": [
+        "enrol on a course"
+      ]
+    },
+    {
+      "term": "give someone a call",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "به کسی زنگ زدن",
+      "usage": "معادل آمریکاییِ give someone a ring.",
+      "tags": [
+        "sample",
+        "collocations",
+        "lesson-variants"
+      ],
+      "related": [
+        "give someone a ring"
+      ]
+    },
+    {
+      "term": "take a course",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "یک دوره گذراندن",
+      "usage": "در انگلیسی آمریکایی رایج است؛ در بریتانیایی do a course هم به کار می‌رود.",
+      "tags": [
+        "sample",
+        "collocations",
+        "lesson-variants"
+      ],
+      "related": [
+        "do a course"
+      ]
+    },
+    {
+      "term": "sit an exam",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "امتحان دادن",
+      "usage": "در انگلیسی بریتانیایی؛ معادل take an exam.",
+      "tags": [
+        "sample",
+        "collocations",
+        "lesson-variants"
+      ],
+      "related": [
+        "take an exam"
+      ]
+    },
+    {
+      "term": "take a rest",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "استراحت کردن",
+      "usage": "شکل دیگری از have a rest.",
+      "tags": [
+        "sample",
+        "collocations",
+        "lesson-variants"
+      ],
+      "related": [
+        "have a rest"
+      ]
+    },
+    {
+      "term": "go shopping",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "خرید کردن",
+      "usage": "شکل دیگری از do some shopping.",
+      "tags": [
+        "sample",
+        "collocations",
+        "lesson-variants"
+      ],
+      "related": [
+        "do some shopping"
+      ]
+    },
+    {
+      "term": "make an effort",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "تلاش کردن",
+      "usage": "می‌گوییم make an effort، نه do an effort.",
+      "tags": [
+        "sample",
+        "collocations",
+        "lesson-variants"
+      ],
+      "related": [
+        "make a special effort"
+      ]
+    },
+    {
+      "term": "have a look at",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "نگاهی به چیزی انداختن",
+      "usage": "در انگلیسی بریتانیایی؛ معادل take a look at.",
+      "tags": [
+        "sample",
+        "collocations",
+        "lesson-variants"
+      ],
+      "related": [
+        "take a look at"
+      ]
+    },
+    {
+      "term": "really easy recipes",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "دستورهای آشپزی واقعاً آسان",
+      "usage": "در متن تمرین، very یا really از totally طبیعی‌تر است.",
+      "tags": [
+        "sample",
+        "collocations",
+        "lesson-variants"
+      ],
+      "related": [
+        "very easy recipes"
+      ]
+    },
+    {
+      "term": "make an impression",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "تأثیر گذاشتن",
+      "usage": "شکل پایهٔ make a good impression.",
+      "tags": [
+        "sample",
+        "collocations",
+        "lesson-variants"
+      ],
+      "related": [
+        "make a good impression"
+      ]
+    },
+    {
+      "term": "utterly exhausted",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "کاملاً خسته و ازپاافتاده",
+      "usage": "در متن، نمونه‌ای از کاربرد utterly با صفت است.",
+      "tags": [
+        "sample",
+        "collocations",
+        "lesson-variants"
+      ]
+    },
+    {
+      "term": "control or manage a situation",
+      "kind": "collocation",
+      "pos": "collocation",
+      "persian": "یک موقعیت را کنترل یا مدیریت کردن",
+      "usage": "در متن از این ترکیب به‌جای lead a situation استفاده شده است.",
+      "tags": [
+        "sample",
+        "collocations",
+        "lesson-variants"
+      ]
+    },
+    {
+      "term": "lead",
+      "kind": "word",
+      "pos": "verb",
+      "persian": "رهبری یا هدایت کردن",
+      "usage": "در این معنی، تلفظ حال /liːd/ است و گذشته led /led/ می‌شود.",
+      "tags": [
+        "sample",
+        "collocations",
+        "lesson-variants"
+      ],
+      "ipaUK": "/liːd/",
+      "ipaUS": "/liːd/",
+      "forms": [
+        {
+          "label": "past",
+          "value": "led"
+        },
+        {
+          "label": "past participle",
+          "value": "led"
+        }
+      ],
+      "related": [
+        "lead a group of people",
+        "lead a country",
+        "lead an expedition",
+        "lead a discussion",
+        "lead an inquiry into something",
+        "lead someone by the nose"
+      ]
+    },
+    {
+      "term": "Uncountable nouns: work, shopping and progress",
+      "kind": "grammar",
+      "pos": "grammar",
+      "persian": "work، shopping و progress اغلب غیرقابل‌شمارش‌اند.",
+      "usage": "می‌گوییم do some work، do some shopping و make good progress. برای progress معمولاً a به کار نمی‌رود.",
+      "tags": [
+        "sample",
+        "collocations",
+        "lesson-variants"
+      ],
+      "related": [
+        "do some work",
+        "do some shopping",
+        "make good progress",
+        "make progress"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "She’s desperately worried about her son.",
+      "translation": "او به‌شدت نگران پسرش است.",
+      "terms": [
+        "desperately worried",
+        "desperately"
+      ]
+    },
+    {
+      "text": "I need to make a decision.",
+      "translation": "باید تصمیم بگیرم.",
+      "terms": [
+        "make a decision"
+      ]
+    },
+    {
+      "text": "He wants to set up his own business.",
+      "translation": "او می‌خواهد کسب‌وکار خودش را راه‌اندازی کند.",
+      "terms": [
+        "set up your own business"
+      ]
+    },
+    {
+      "text": "She’s having a party.",
+      "translation": "او مهمانی برگزار می‌کند.",
+      "terms": [
+        "have a party"
+      ]
+    },
+    {
+      "text": "She’s taking an exam.",
+      "translation": "او دارد امتحان می‌دهد.",
+      "terms": [
+        "take an exam"
+      ]
+    },
+    {
+      "text": "She’s giving a lecture.",
+      "translation": "او دارد سخنرانی می‌کند.",
+      "terms": [
+        "give a lecture"
+      ]
+    },
+    {
+      "text": "She’s making good progress.",
+      "translation": "او دارد پیشرفت خوبی می‌کند.",
+      "terms": [
+        "make good progress"
+      ]
+    },
+    {
+      "text": "She’s doing her duty.",
+      "translation": "او دارد وظیفه‌اش را انجام می‌دهد.",
+      "terms": [
+        "do your duty"
+      ]
+    },
+    {
+      "text": "We’re having a party on Saturday.",
+      "translation": "شنبه مهمانی داریم.",
+      "terms": [
+        "have a party"
+      ]
+    },
+    {
+      "text": "I’m taking an exam tomorrow.",
+      "translation": "فردا امتحان می‌دهم.",
+      "terms": [
+        "take an exam"
+      ]
+    },
+    {
+      "text": "The professor is giving a lecture.",
+      "translation": "استاد دارد سخنرانی می‌کند.",
+      "terms": [
+        "give a lecture"
+      ]
+    },
+    {
+      "text": "Everyone should do their duty.",
+      "translation": "همه باید وظیفه‌شان را انجام دهند.",
+      "terms": [
+        "do your duty"
+      ]
+    },
+    {
+      "text": "In the morning I did some work in the garden, then I had a rest for about an hour before going out to do some shopping in town. It was my sister’s birthday and I wanted to make a special effort to cook a nice meal for her. I took a look at a new Thai cookery book in the bookshop and decided to buy it. It has very easy recipes, and I managed to make a good impression with my first Thai meal. I think my sister thoroughly enjoyed her birthday.",
+      "translation": "",
+      "terms": [
+        "do some work",
+        "have a rest",
+        "do some shopping",
+        "make a special effort",
+        "take a look at",
+        "very easy recipes",
+        "make a good impression",
+        "thoroughly enjoy"
+      ]
+    },
+    {
+      "text": "I managed to make a good impression on my sister with my first Thai meal.",
+      "translation": "با اولین غذای تایلندی‌ام روی خواهرم تأثیر خوبی گذاشتم.",
+      "terms": [
+        "make a good impression"
+      ]
+    },
+    {
+      "text": "Maya leads a group of volunteers.",
+      "translation": "مایا گروهی از داوطلبان را رهبری می‌کند.",
+      "terms": [
+        "lead a group of people",
+        "lead"
+      ]
+    },
+    {
+      "text": "She led the country during a difficult time.",
+      "translation": "او در دوران دشواری کشور را رهبری کرد.",
+      "terms": [
+        "lead a country",
+        "lead"
+      ]
+    },
+    {
+      "text": "Dr Lee will lead an expedition to the mountains.",
+      "translation": "دکتر لی گروهی را در سفری اکتشافی به کوهستان هدایت خواهد کرد.",
+      "terms": [
+        "lead an expedition",
+        "lead"
+      ]
+    },
+    {
+      "text": "Our teacher led a discussion about family life.",
+      "translation": "معلممان بحثی دربارهٔ زندگی خانوادگی را هدایت کرد.",
+      "terms": [
+        "lead a discussion",
+        "lead"
+      ]
+    },
+    {
+      "text": "The police are leading an inquiry into the fire.",
+      "translation": "پلیس مسئول هدایت تحقیق دربارهٔ آتش‌سوزی است.",
+      "terms": [
+        "lead an inquiry into something",
+        "lead"
+      ]
+    },
+    {
+      "text": "He lets his friends lead him by the nose.",
+      "translation": "می‌گذارد دوستانش کاملاً کنترلش کنند.",
+      "terms": [
+        "lead someone by the nose",
+        "lead"
+      ]
+    },
+    {
+      "text": "I desperately need some sleep.",
+      "translation": "به‌شدت به کمی خواب نیاز دارم.",
+      "terms": [
+        "desperately need something",
+        "desperately"
+      ]
+    },
+    {
+      "text": "He desperately wants to find a job.",
+      "translation": "او خیلی می‌خواهد کاری پیدا کند.",
+      "terms": [
+        "desperately want to do something",
+        "desperately"
+      ]
+    },
+    {
+      "text": "She desperately tried to open the door.",
+      "translation": "او با تمام تلاش سعی کرد در را باز کند.",
+      "terms": [
+        "desperately try to do something",
+        "desperately"
+      ]
+    },
+    {
+      "text": "They desperately searched for their lost dog.",
+      "translation": "آن‌ها با نگرانی دنبال سگ گم‌شده‌شان گشتند.",
+      "terms": [
+        "desperately search for something",
+        "desperately"
+      ]
+    },
+    {
+      "text": "He was in severe pain after the accident.",
+      "translation": "بعد از تصادف درد شدیدی داشت.",
+      "terms": [
+        "severe pain",
+        "pain"
+      ]
+    },
+    {
+      "text": "She has chronic back pain.",
+      "translation": "او درد مزمن کمر دارد.",
+      "terms": [
+        "chronic pain",
+        "pain"
+      ]
+    },
+    {
+      "text": "This medicine may relieve the pain.",
+      "translation": "این دارو ممکن است درد را تسکین دهد.",
+      "terms": [
+        "relieve the pain",
+        "pain"
+      ]
+    },
+    {
+      "text": "My foot hurts. I’m in pain.",
+      "translation": "پایم درد می‌کند؛ درد دارم.",
+      "terms": [
+        "be in pain",
+        "pain"
+      ]
+    },
+    {
+      "text": "Saving some money was a wise decision.",
+      "translation": "پس‌انداز کردن مقداری پول تصمیم عاقلانه‌ای بود.",
+      "terms": [
+        "a wise decision",
+        "wise"
+      ]
+    },
+    {
+      "text": "It was a wise move to leave early.",
+      "translation": "زود رفتن اقدام سنجیده‌ای بود.",
+      "terms": [
+        "a wise move",
+        "wise"
+      ]
+    },
+    {
+      "text": "My grandfather gave me some wise words.",
+      "translation": "پدربزرگم حرف‌های عاقلانه‌ای به من زد.",
+      "terms": [
+        "wise words",
+        "wise"
+      ]
+    },
+    {
+      "text": "It would be wise to check the address first.",
+      "translation": "عاقلانه است که اول نشانی را بررسی کنی.",
+      "terms": [
+        "be wise to do something",
+        "wise"
+      ]
+    },
+    {
+      "text": "They run a small business together.",
+      "translation": "آن‌ها با هم کسب‌وکار کوچکی را اداره می‌کنند.",
+      "terms": [
+        "run a business",
+        "run"
+      ]
+    },
+    {
+      "text": "He’s training to run a marathon.",
+      "translation": "او دارد برای دویدن در یک ماراتن تمرین می‌کند.",
+      "terms": [
+        "run a marathon",
+        "run"
+      ]
+    },
+    {
+      "text": "We’ve run out of milk.",
+      "translation": "شیرمان تمام شده است.",
+      "terms": [
+        "run out of something",
+        "run"
+      ]
+    },
+    {
+      "text": "We ran into trouble on the way home.",
+      "translation": "در راه خانه به مشکل برخوردیم.",
+      "terms": [
+        "run into trouble",
+        "run"
+      ]
+    },
+    {
+      "text": "I need to make a decision about my course.",
+      "translation": "باید دربارهٔ دوره‌ام تصمیم بگیرم.",
+      "terms": [
+        "make a decision"
+      ]
+    }
+  ]
+}

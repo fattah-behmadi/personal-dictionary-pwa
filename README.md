@@ -19,7 +19,7 @@ npm ci
 npm run dev
 ```
 
-Open the localhost URL printed by Vite. Start with **Add entry** or **Add example**. A fresh device intentionally has no sample or synchronized library. Save meanings, forms, and examples, then reload to check persistence.
+Open the localhost URL printed by Vite. An empty local library starts with 65 sample entries and 37 linked examples extracted from `data.txt`. Start with a sample, **Add entry**, or **Add example**. Save meanings, forms, and examples, then reload to check persistence.
 
 ```sh
 npm test
@@ -43,7 +43,11 @@ The workflow tests, lints, builds, and publishes `dist`. Vite's relative `base: 
 
 ## Local records and search
 
-- Schema version 1 records use stable `entry:UUID` and `example:UUID` IDs. Senses and forms have stable IDs within an entry. Related entries use explicit `entryId` relationships; examples link to any number of entries and optional `senseId`s. This is a document database, with no SQL tables or foreign keys.
+- Initial sample content lives in `src/models/library/data/initial-sample-data.json`. It includes English collocations, Persian meanings, usage/correction notes, regional variants, the saved forms of **lead**, and four senses of **run**. Samples are tagged `sample` and marked unverified so you can review or remove them like other records. Missing translations and pronunciation recordings are left empty.
+- The application initializes samples only in an empty database. A device-only `_local/initial-sample-data` marker prevents repeated seeding, including after deletion; existing libraries and trash are left intact. Interrupted initialization resumes without overwriting existing records. Fixed IDs and timestamps avoid duplicate starter records when two devices synchronize.
+- After changing the lesson, run `npm run samples:extract` to regenerate the bundled dataset, then run the tests and build. Regeneration affects future initialization; it does not overwrite existing libraries. Tests that need an empty library can use `createAppServices({seedSamples: false})`.
+
+- Schema version 1 user records use stable `entry:UUID` and `example:UUID` IDs; bundled samples use a deterministic `sample-v1` identifier. Senses and forms have stable IDs within an entry. Related entries use explicit `entryId` relationships; examples link to any number of entries and optional `senseId`s. This is a document database, with no SQL tables or foreign keys.
 - Entry kinds: word, collocation, phrase, idiom, grammar. Meanings, parts of speech, Persian meanings, usage, forms, tags, notes, IPA and HTTP(S) audio URLs are editable. English UI is LTR; dictionary translations use automatic text direction.
 - Entries may be incomplete with zero senses. Every saved sense must have an English definition or Persian meaning. This supports a quick capture flow and reports for incomplete entries.
 - Deleting moves a record to recoverable trash, preserving IDs and links. Examples remain independent when an entry is trashed. Removing a sense with linked examples is blocked: edit/reassign those example links first. Restore linked records separately as needed. There is intentionally no automatic permanent purge.
