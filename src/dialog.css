@@ -1,0 +1,3 @@
+dialog.modal:not([open]){display:none}
+dialog.modal[open]{display:flex;position:fixed;inset:0;width:calc(100% - 40px);margin:auto;color:inherit}
+dialog.modal::backdrop{background:#22161166}

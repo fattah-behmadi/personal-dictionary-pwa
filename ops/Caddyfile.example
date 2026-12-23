@@ -1,0 +1,7 @@
+# Run on the home computer. Arrange local DNS and trust Caddy's local CA
+# on every client. Allow this HTTPS listener from the home LAN only.
+# No router port forwarding. This is not a public deployment configuration.
+lexicon.home.arpa {
+    tls internal
+    reverse_proxy 127.0.0.1:5984
+}
