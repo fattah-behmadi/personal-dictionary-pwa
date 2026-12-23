@@ -1,0 +1,7 @@
+.stats{display:grid;gap:15px;border-top:1px solid var(--border);padding-top:18px}
+.stats>div{background:var(--low);padding:12px}
+.stats small{display:block;font-size:10px;color:var(--muted);margin-bottom:5px}
+.stats strong{font-size:11px}
+.conflict{border-color:#b8554f}
+.version{background:var(--low);padding:15px;border:1px solid var(--border);border-radius:4px;min-width:0}
+.version small{font-size:10px;color:var(--muted)}

@@ -1,0 +1,10 @@
+.entry-hero h2{font-size:39px}
+.entry-hero select{width:auto;font-size:11px;padding:7px;min-height:36px;max-width:220px}
+.entry-hero .ipa{font-size:14px}
+.sense-number{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;background:var(--primary-light);color:var(--primary);border-radius:50%;font-size:13px;margin-right:6px}
+.sense .example{padding:17px;background:#faf8f5;border-color:#e4dad1}
+.definition{font-size:16px}
+.usage{border-left:2px solid #d5c4ba;padding-left:13px;font-size:12px;color:var(--muted);white-space:pre-wrap}
+.form-pill{background:var(--low);border:1px solid #e8dfd7;padding:8px 14px;display:flex;flex-direction:column;border-radius:4px}
+.form-pill small{font-size:10px;color:var(--muted)}
+.form-pill strong{font-size:15px}

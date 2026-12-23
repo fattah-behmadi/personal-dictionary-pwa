@@ -1,0 +1,10 @@
+input[type=checkbox]{width:17px;height:17px;min-height:0;accent-color:var(--primary);flex-shrink:0}
+.field{display:flex;flex-direction:column;gap:7px;font-size:12px;min-width:0}
+.field>span{font-weight:600;color:#5a4d47}
+.field small{color:var(--muted);font-size:11px;font-weight:400}
+.notice{padding:20px;background:#fbf0e1;border:1px solid #e6d3b9;border-radius:4px;color:#68471e;font-size:13px}
+.notice h3{margin-bottom:5px}
+.notice p{margin-bottom:10px}
+.notice.error{color:#8b2123;background:#fff2f0;border-color:#deb8b2;white-space:pre-wrap;overflow-wrap:anywhere}
+.check{display:flex;align-items:center;gap:10px;font-size:12px;line-height:1.7}
+.check input{margin:0}

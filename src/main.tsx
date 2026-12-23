@@ -4,9 +4,8 @@ import '@fontsource/plus-jakarta-sans/latin-400.css';
 import '@fontsource/plus-jakarta-sans/latin-500.css';
 import '@fontsource/plus-jakarta-sans/latin-600.css';
 import '@fontsource/plus-jakarta-sans/latin-700.css';
-import App from './App';
-import './styles.css';
-import './dialog.css';
+import App from './app/App';
+import './views/styles/index.css';
 class Boundary extends Component<{children:ReactNode},{error:boolean}>{
   state={error:false};
   static getDerivedStateFromError(){return {error:true};}

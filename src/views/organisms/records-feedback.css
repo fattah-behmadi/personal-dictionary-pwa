@@ -1,0 +1,14 @@
+.card{background:#fff;border:1px solid var(--border);border-radius:5px;padding:24px}
+.card.stack{gap:17px}
+.example{background:#fffdfb}
+.example .sentence{font-size:15px;line-height:1.85}
+.match-reason{color:#8c5400;font-size:10px;background:#fbf0e1;border-radius:3px;padding:4px 8px;align-self:flex-start}
+.update-banner{padding:10px 28px;background:#e1f3ec;color:#0e4231;display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:11px}
+.update-banner button{font-size:11px;min-height:30px}
+.toast{position:fixed;bottom:22px;left:calc(50% + 126px);transform:translateX(-50%);z-index:70;max-width:min(680px,90vw);display:flex;align-items:center;gap:14px;border-radius:5px;padding:13px 16px;background:#332e2c;color:#fff;font-size:12px;box-shadow:0 6px 24px #25120824}
+.toast>span{min-width:0}
+.toast button{background:transparent;color:#fff;border-color:#81736a;font-size:11px;flex-shrink:0}
+.toast .icon-button{border:0;min-height:28px;width:28px;padding:3px}
+.modal-backdrop{position:fixed;inset:0;background:#22161166;display:grid;place-items:center;z-index:80;padding:24px}
+.modal{max-width:470px;box-shadow:0 12px 50px #27151033}
+.modal p{font-size:13px;overflow-wrap:anywhere}

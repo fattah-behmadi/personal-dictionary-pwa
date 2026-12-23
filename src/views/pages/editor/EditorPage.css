@@ -1,0 +1,2 @@
+.link-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 40px;gap:12px;align-items:end}
+.editor .card{padding:24px}
