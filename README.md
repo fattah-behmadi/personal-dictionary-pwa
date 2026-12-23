@@ -2,6 +2,14 @@
 
 A local-first English dictionary PWA built with React, TypeScript, Vite, PouchDB (IndexedDB), MiniSearch, and Zod. No server, account, API key, or sync configuration is required for local use.
 
+## Interface languages
+
+Use the language selector in the header to switch between English and فارسی. The app remembers the choice on this device. On a first visit it uses the browser language, with English as the fallback. Farsi uses right-to-left layout and a bundled Vazirmatn font; English vocabulary, audio URLs, and JSON remain left-to-right.
+
+Translations use i18next and react-i18next. Each page has a separate namespace and a matching JSON file in `src/i18n/locales/en/` and `src/i18n/locales/fa/`: `library`, `entry-detail`, `editor`, `assistant`, `reports`, `settings`, and `trash`. Shared navigation and controls live in `common.json`; model and gateway error translations live in `errors.json`. All translations and fonts are bundled for offline use.
+
+In a page, use `const {t} = useTranslation('library')` and render `t('yourLexiconStartsHere')`. Use `t('addEntry', {ns: 'common'})` for shared text. Add matching keys to both language files, use interpolation such as `{{count}}` for dynamic messages, and `_one` / `_other` suffixes for plurals. Register new namespaces in `src/i18n/index.ts`. Keep stored content, enum values, prompts, and API payloads independent of the interface language; translate option labels while keeping explicit stable `value` attributes. Use `formatDate` for displayed dates and `dir="auto"` for mixed-language user content. Translation tests check namespace/key parity and interpolation placeholders.
+
 ## Run and verify
 
 Use Node.js 22.22.2+ in the 22 LTS line, 24.15+ in the 24 LTS line, or Node 26+, and npm. On Windows PowerShell, use `npm.cmd` if script execution policy blocks `npm`.

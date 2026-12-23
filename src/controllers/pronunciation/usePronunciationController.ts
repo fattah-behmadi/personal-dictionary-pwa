@@ -1,10 +1,11 @@
-import {useEffect,useState} from 'react';
-import {Volume2} from 'lucide-react';
-import type {Entry} from '../../models/library/records';
+import { useEffect,useState } from 'react';
+import { useTranslation } from 'react-i18next';
+import '../../i18n/index';
+import type { Entry } from '../../models/library/records';
 
-import {useServices} from '../servicesContext';
+import { useServices } from '../servicesContext';
 export type PronunciationOptions={entry:Entry;notify:(m:string)=>void};
-export function usePronunciationController(options:PronunciationOptions){
+export function usePronunciationController(options:PronunciationOptions){const {t}=useTranslation('common');
 const {entry,notify}=options;
 const {speech}=useServices();
 const [voices,setVoices]=useState<SpeechSynthesisVoice[]>([]);
@@ -15,7 +16,7 @@ useEffect(()=>{if(!supported)return;const load=()=>setVoices(speech.getVoices())
 const available=voices.filter(v=>v.lang.toLowerCase()===region.toLowerCase());
 const selected=available.find(v=>v.voiceURI===voice)||available[0];
 const offline=navigator.onLine===false;
-function speak(){if(!supported||!selected)return;if(offline&&!selected.localService){notify('This voice requires internet. Select a local voice or reconnect.');return;}speech.speak(entry.term,region,selected,()=>notify('Pronunciation is unavailable from this voice. Try another voice.'));}
+function speak(){if(!supported||!selected)return;if(offline&&!selected.localService){notify(t("thisVoiceRequiresInternetSelectALocalVoiceOrReconnect"));return;}speech.speak(entry.term,region,selected,()=>notify(t("pronunciationIsUnavailableFromThisVoiceTryAnotherVoice")));}
 
 return {entry,notify,region,setRegion,voice,setVoice,supported,available,selected,offline,speak};
 }

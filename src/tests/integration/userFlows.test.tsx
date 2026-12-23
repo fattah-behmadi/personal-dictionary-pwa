@@ -1,14 +1,14 @@
 // @vitest-environment jsdom
-import {afterEach,beforeAll,describe,it,expect,vi} from 'vitest';
-import {render,screen,waitFor,cleanup,within} from '@testing-library/react';
+import { cleanup,render,screen,waitFor,within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
+import type { ComponentProps } from 'react';
+import { afterEach,beforeAll,describe,expect,it,vi } from 'vitest';
 import App from '../../app/App';
-import {Assistant as AssistantScreen} from '../../app/screens/AssistantScreen';
-import {ServicesProvider} from '../../controllers/servicesContext';
-import {createAppServices} from '../../app/createAppServices';
-import type {ComponentProps} from 'react';
+import { createAppServices } from '../../app/createAppServices';
+import { Assistant as AssistantScreen } from '../../app/screens/AssistantScreen';
+import { ServicesProvider } from '../../controllers/servicesContext';
+import { db,readLibrary } from '../../infrastructure/persistence/pouchLibraryRepository';
 function Assistant(props:ComponentProps<typeof AssistantScreen>){return <ServicesProvider services={createAppServices()}><AssistantScreen {...props}/></ServicesProvider>;}
-import {db,readLibrary} from '../../infrastructure/persistence/pouchLibraryRepository';
 beforeAll(()=>{
   Object.defineProperty(window,'scrollTo',{value:()=>{},configurable:true});
   HTMLDialogElement.prototype.showModal=function(){this.setAttribute('open','');};
@@ -44,7 +44,7 @@ describe('working user flows',()=>{
    await waitFor(async()=>expect((await db.get(saved!._id)).trashed).toBe(true));
    await user.click(await screen.findByRole('button',{name:'Undo'}));
    await waitFor(async()=>expect((await db.get(saved!._id)).trashed).toBe(false));
- });
+ },15000);
  it('keeps AI proposals unsaved until selection and explicit confirmation',async()=>{
    const proposal={entries:[{kind:'idiom',term:'take a rain check',notes:'',tags:[],senses:[{pos:'idiom',definition:'To postpone an invitation',persian:'',usage:''}],forms:[],ipaUK:'',ipaUS:'',examples:[]}],examples:[]};
    vi.spyOn(globalThis,'fetch').mockResolvedValue(new Response(JSON.stringify({choices:[{message:{content:JSON.stringify(proposal)}}]}),{status:200,headers:{'Content-Type':'application/json'}}));

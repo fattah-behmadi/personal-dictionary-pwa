@@ -1,0 +1,141 @@
+html[lang="fa"] {
+  font-family: "Vazirmatn", Tahoma, sans-serif;
+  letter-spacing: normal;
+}
+html[lang="fa"] h1,
+html[lang="fa"] h2,
+html[lang="fa"] h3,
+html[lang="fa"] .eyebrow,
+html[lang="fa"] .brand small,
+html[lang="fa"] .result-group {
+  letter-spacing: normal;
+}
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+.language-switcher select {
+  width: auto;
+  min-width: 88px;
+}
+input,
+textarea {
+  text-align: start;
+}
+.sentence,
+.definition,
+.ipa,
+.term-button,
+.entry-hero h2,
+.form-pill,
+.code,
+pre {
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
+}
+html[dir="rtl"] .sidebar {
+  inset: 0 0 0 auto;
+  border-right: 0;
+  border-left: 1px solid var(--border);
+}
+html[dir="rtl"] .workspace {
+  margin-left: 0;
+  margin-right: 252px;
+}
+html[dir="rtl"] .count {
+  margin-left: 0;
+  margin-right: auto;
+}
+html[dir="rtl"] .entry-card {
+  border-left: 1px solid var(--border);
+  border-right: 3px solid var(--primary);
+}
+html[dir="rtl"] .sense-number {
+  margin-right: 0;
+  margin-left: 6px;
+}
+html[dir="rtl"] .usage,
+html[dir="rtl"] .suggestion blockquote {
+  border-left: 0;
+  border-right: 2px solid #d5c4ba;
+  padding-left: 0;
+  padding-right: 13px;
+}
+html[dir="rtl"] .message.assistant {
+  border-left: 0;
+  border-right: 2px solid var(--primary);
+}
+html[dir="rtl"] .stat,
+html[dir="rtl"] .review-row {
+  text-align: right;
+}
+html[dir="rtl"] .search-box input {
+  padding-left: 12px;
+  padding-right: 0;
+}
+html[dir="rtl"] .lucide-arrow-left,
+html[dir="rtl"] .lucide-arrow-right {
+  transform: scaleX(-1);
+}
+html[dir="rtl"] .message.user {
+  margin-left: 0;
+  margin-right: 35px;
+}
+html[dir="rtl"] .message.assistant {
+  margin-right: 0;
+  margin-left: 20px;
+}
+html[dir="rtl"] .toast {
+  left: calc(50% - 126px);
+}
+@media (min-width: 1450px) {
+  html[dir="rtl"] .workspace {
+    margin-right: 270px;
+  }
+}
+@media (max-width: 1100px) {
+  html[dir="rtl"] .workspace {
+    margin-right: 220px;
+  }
+  html[dir="rtl"] .toast {
+    left: calc(50% - 110px);
+  }
+}
+@media (max-width: 760px) {
+  html[dir="rtl"] .workspace {
+    margin-right: 0;
+  }
+  .topbar-actions {
+    gap: 6px;
+  }
+  .language-switcher select {
+    min-width: 72px;
+    font-size: 11px;
+    padding: 7px;
+  }
+  .topbar {
+    flex-wrap: wrap;
+    height: auto;
+    min-height: 73px;
+  }
+  .topbar > .row {
+    min-width: 0;
+  }
+  html[dir="rtl"] .toast {
+    left: 50%;
+  }
+  html[dir="rtl"] .message.user {
+    margin-right: 18px;
+  }
+  html[dir="rtl"] .message.assistant {
+    margin-left: 5px;
+  }
+}
+@media print {
+  html[dir="rtl"] .workspace {
+    margin: 0;
+  }
+}

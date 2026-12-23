@@ -13,3 +13,4 @@
 @import '../pages/assistant/AssistantPage.css';
 @import 'responsive.css';
 @import '../organisms/TrashDialog/TrashDialog.css';
+@import 'i18n.css';
